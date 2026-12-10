@@ -91,7 +91,6 @@ TARGET_KERNEL_SOURCE := kernel/xiaomi/surya
 TARGET_LMKD_STATS_LOG := true
 
 # Media
-TARGET_USES_ION := true
 
 # Partitions
 BOARD_FLASH_BLOCK_SIZE := 131072
