@@ -248,3 +248,6 @@ wifi.aware.interface=wifi-aware0
 
 # System properties
 ro.product.property_source_order=odm,vendor,product,system_ext,system
+
+# Blur
+ro.surface_flinger.supports_background_blur=1
