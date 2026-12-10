@@ -24,7 +24,7 @@
         android:key="doze_enable"
         android:title="@string/ambient_display_enable_title" />
 
-    <SwitchPreference
+    <SwitchPreferenceCompat
         android:key="always_on_display"
         android:disableDependentsState="true"
         android:icon="@drawable/ic_doze_aod"
@@ -32,18 +32,32 @@
         android:summary="@string/ambient_display_always_on_summary"
         android:persistent="false" />
 
-    <SwitchPreference
-        android:key="wake_on_gesture"
-        android:defaultValue="false"
-        android:icon="@drawable/ic_doze_wake"
-        android:title="@string/wake_on_gesture_title"
-        android:summary="@string/wake_on_gesture_summary" />
+    <ListPreference
+        android:key="doze_brightness"
+        android:defaultValue="0"
+        android:title="@string/doze_brightness_title"
+        android:summary="@string/doze_brightness_summary"
+        android:entries="@array/doze_brightness_level"
+        android:entryValues="@array/doze_brightness_level_mode" />
+
+    <PreferenceCategory
+        android:key="gestures"
+        android:title="@string/ambient_display_gestures_title">
+
+        <SwitchPreferenceCompat
+            android:key="wake_on_gesture"
+            android:defaultValue="false"
+            android:icon="@drawable/ic_doze_wake"
+            android:title="@string/wake_on_gesture_title"
+            android:summary="@string/wake_on_gesture_summary" />
+
+    </PreferenceCategory>
 
     <PreferenceCategory
         android:key="pickup_sensor"
         android:title="@string/pickup_sensor_title">
 
-        <SwitchPreference
+        <SwitchPreferenceCompat
             android:key="gesture_pick_up"
             android:defaultValue="false"
             android:icon="@drawable/ic_doze_pickup"
@@ -56,14 +70,14 @@
         android:key="proximity_sensor"
         android:title="@string/proximity_sensor_title">
 
-        <SwitchPreference
+        <SwitchPreferenceCompat
             android:key="gesture_hand_wave"
             android:defaultValue="false"
             android:icon="@drawable/ic_doze_hand"
             android:title="@string/hand_wave_gesture_title"
             android:summary="@string/hand_wave_gesture_summary" />
 
-        <SwitchPreference
+        <SwitchPreferenceCompat
             android:key="gesture_pocket"
             android:defaultValue="false"
             android:icon="@drawable/ic_doze_pocket"
