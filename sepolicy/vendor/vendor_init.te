@@ -6,3 +6,6 @@ set_prop(vendor_init, vendor_power_prop)
 allow vendor_init unlabeled:{ dir file } { getattr relabelfrom };
 
 set_prop(vendor_init, vendor_fp_prop)
+
+set_prop(vendor_init, vendor_cnd_prop)
+set_prop(vendor_init, vendor_ims_prop)
