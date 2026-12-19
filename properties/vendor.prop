@@ -138,6 +138,7 @@ debug.sf.late.sf.duration=15666666
 debug.sf.late.app.duration=13666666
 debug.sf.early.sf.duration=15666666
 debug.sf.early.app.duration=13666666
+debug.sf.treat_170m_as_sRGB=1
 debug.sf.earlyGl.sf.duration=15666666
 debug.sf.earlyGl.app.duration=13666666
 debug.sf.enable_gl_backpressure=0
