@@ -2,16 +2,7 @@
 dalvik.vm.dex2oat64.enabled=true
 
 # Media
-media.aac_51_output_enabled=true
-media.stagefright.enable-aac=true
-media.stagefright.enable-fma2dp=true
-media.stagefright.enable-http=true
-media.stagefright.enable-player=true
-media.stagefright.enable-qcp=true
-media.stagefright.enable-scan=true
 media.stagefright.thumbnail.prefer_hw_codecs=true
-mmp.enable.3g2=true
-persist.mm.enable.prefetch=true
 
 # Netflix custom property
 ro.netflix.bsp_rev=Q6150-17263-1
@@ -21,18 +12,9 @@ persist.rcs.supported=1
 
 # Radio
 persist.radio.multisim.config=dsds
-persist.radio.NO_STAPA=1
-persist.radio.VT_CAM_INTERFACE=1
-persist.radio.VT_HYBRID_ENABLE=1
-ril.subscription.types=RUIM
-ro.telephony.default_cdma_sub=0
-telephony.lteOnCdmaDevice=1
 
 # Recovery
 ro.recovery.ui.margin_height=48
-
-# System Server
-arm64.memtag.process.system_server=off
 
 # WiFi
 wifi.interface=wlan0
